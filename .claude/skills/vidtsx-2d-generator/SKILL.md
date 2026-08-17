@@ -102,9 +102,9 @@ const ComponentName: React.FC = () => {
   const { fps, durationInFrames, width, height } = useVideoConfig();
 
   return (
-    <AbsoluteFill style={{ backgroundColor: COLORS.background }}>
+    &lt;AbsoluteFill style={{ backgroundColor: COLORS.background }}&gt;
       {/* Content */}
-    </AbsoluteFill>
+    &lt;/AbsoluteFill&gt;
   );
 };
 
@@ -258,8 +258,8 @@ When the user names a style, load its palette and characteristics from **`refere
 
 A shot is not done until you have **looked at it**. After writing the `.tsx`, render at least one still and open it — never hand over a shot you have only reasoned about. Rendering succeeds and the numbers look right, yet text overflows its card, an image is cropped at the wrong crop, an element is off-screen, or two things overlap. Only a screenshot catches these.
 
-- Render a still (e.g. `node scripts/render-all.mjs --still --scale=1 <ShotId>`) and Read the PNG.
-- For time-based reveals (elements entering on a cue, scrolls, staged phases), a single 60%-of-duration still is not enough — render the full clip and pull frames at each key moment (`ffmpeg -ss <t> -i out/<id>.mp4 -frames:v 1 f.jpg`), or render stills at several offsets. Verify the state at each cue, not just one frame.
+- Render a still (e.g. `node scripts/render-all.mjs --still --scale=1 [ShotId]`) and Read the PNG.
+- For time-based reveals (elements entering on a cue, scrolls, staged phases), a single 60%-of-duration still is not enough — render the full clip and pull frames at each key moment (`ffmpeg -ss [t] -i out/[id].mp4 -frames:v 1 f.jpg`), or render stills at several offsets. Verify the state at each cue, not just one frame.
 - Check specifically: images fit their slot (no important content cropped; prefer `objectFit: contain` on a matching background for heterogeneous real images), text is not clipped or overflowing, nothing is off the safe area, and each animated element is actually visible when it should be.
 - If it is composited over other footage, also spot-check a frame from the final baked output, not just the isolated shot.
 
