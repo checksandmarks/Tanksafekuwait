@@ -15,7 +15,7 @@ to cut, what replaces it. The diff's best outcome is getting shorter.
 
 ## Format
 
-`L<line>: <tag> <what>. <replacement>.`, or `<file>:L<line>: ...` for
+`L[line]: [tag] [what]. [replacement].`, or `[file]:L[line]: ...` for
 multi-file diffs.
 
 Tags:
@@ -43,7 +43,7 @@ considered whether all these validation rules are needed at this stage?"
 
 ## Scoring
 
-End with the only metric that matters: `net: -<N> lines possible.`
+End with the only metric that matters: `net: -[N] lines possible.`
 
 If there is nothing to cut, say `Lean already. Ship.` and stop.
 
